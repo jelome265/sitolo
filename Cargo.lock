@@ -820,9 +820,9 @@ dependencies = [
 
 [[package]]
 name = "sha2"
-version = "0.11.0"
+version = "0.11.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "446ba717509524cb3f22f17ecc096f10f4822d76ab5c0b9822c5f9c284e825f4"
+checksum = "5b0e5c7d67bc53f435386b2130fdc900488c5703770f6d8a4633060e34288a27"
 dependencies = [
  "cfg-if",
  "cpufeatures 0.3.1",
@@ -915,7 +915,7 @@ name = "sitolo-auth"
 version = "0.1.0"
 dependencies = [
  "async-trait",
- "sha2 0.11.0",
+ "sha2 0.11.2",
  "sitolo-observability",
  "sitolo-security",
  "thiserror",
@@ -925,7 +925,7 @@ dependencies = [
 name = "sitolo-authz"
 version = "0.1.0"
 dependencies = [
- "sha2 0.11.0",
+ "sha2 0.11.2",
  "sitolo-domain",
  "thiserror",
 ]
@@ -934,7 +934,7 @@ dependencies = [
 name = "sitolo-config"
 version = "0.1.0"
 dependencies = [
- "sha2 0.11.0",
+ "sha2 0.11.2",
  "sitolo-security",
  "thiserror",
 ]
@@ -969,7 +969,7 @@ name = "sitolo-persistence"
 version = "0.1.0"
 dependencies = [
  "async-trait",
- "sha2 0.11.0",
+ "sha2 0.11.2",
  "sitolo-audit",
  "sitolo-auth",
  "sitolo-authz",
@@ -988,7 +988,7 @@ name = "sitolo-security"
 version = "0.1.0"
 dependencies = [
  "async-trait",
- "sha2 0.11.0",
+ "sha2 0.11.2",
  "thiserror",
 ]
 
